@@ -1,4 +1,4 @@
-![](<img alt="" /></p>)<h2>Supply Chain Analytics Market</h2>
+<h2>Supply Chain Analytics Market</h2>
 <p>The Global Supply Chain Analytics Market size is projected to grow at a <strong>CAGR of XX%</strong> during the forecast period.</p>
 <p>The Global Supply Chain Analytics Market Research Report provides a comprehensive evaluation of the present industry scenario and future growth prospects over the forecast period. The research report analyzes and summarizes all important aspects of the market including technological evolution, recent industry trends and competitive landscape, market segmentation and key regions. 
 <h2>Research Methodology</h2>
