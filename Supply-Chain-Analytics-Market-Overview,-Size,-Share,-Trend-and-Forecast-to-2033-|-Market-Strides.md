@@ -1,7 +1,6 @@
-<h2>Supply Chain Analytics Market</h2>
+![](<img alt="" /></p>)<h2>Supply Chain Analytics Market</h2>
 <p>The Global Supply Chain Analytics Market size is projected to grow at a <strong>CAGR of XX%</strong> during the forecast period.</p>
 <p>The Global Supply Chain Analytics Market Research Report provides a comprehensive evaluation of the present industry scenario and future growth prospects over the forecast period. The research report analyzes and summarizes all important aspects of the market including technological evolution, recent industry trends and competitive landscape, market segmentation and key regions. 
-<img alt="" /></p>
 <h2>Research Methodology</h2>
 <p>Our research methodology constitutes a mix of secondary &amp; primary research which ideally starts from exhaustive data mining, conducting primary interviews (suppliers/distributors/end-users), and formulating insights, estimates, growth rates accordingly. Final primary validation is a mandate to confirm our research findings with Key Opinion Leaders (KoLs), Industry Experts, Mining and Metal Filtration includes major supplies &amp; Independent Consultants among others.</p>
 <p>The Global Supply Chain Analytics Market Report provides a 360-degree view of the latest trends, insights, and predictions for the global market, along with detailed analysis of various regional market conditions, market trends, and forecasts for the various segments and sub-segments.</p>
